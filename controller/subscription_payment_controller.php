@@ -13,7 +13,7 @@ if (!$subscriptionId || !$amount || !$plan) {
 }
 
 // PayMongo Integration
-$secret_key = "sk_test_PDDvyomftMtFR5XHP8CKzfXw"; // Replace with your actual PayMongo secret key
+$secret_key = getenv("PAYMONGO_SECRET_KEY");
 
 // Prepare line items (subscription-related)
 $line_items = [
