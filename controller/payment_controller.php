@@ -90,7 +90,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
     // 5️⃣ E-payment via PayMongo
     // -----------------------------
     if ($paymentMethod === 'e_payment') {
-        $secret_key = "sk_test_PDDvyomftMtFR5XHP8CKzfXw";
+        $secret_key = getenv("PAYMONGO_SECRET_KEY");
 
         $line_items = [
             [
